@@ -2,7 +2,7 @@ import Note from "../models/Note.js";
 
 export  async function getAllNotes(_,res){
     try {
-        const notes = await Note.find().sort({createdAt:-1});
+        const notes = await Note.find().sort({createdAt:-1}).lean();
         res.status(200).json(notes);
     } catch (error) {
         console.error("Error fetching notes:", error);

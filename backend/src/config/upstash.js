@@ -5,6 +5,7 @@ dotenv.config();
 //allows 10 request per 20 seconds
 const ratelimit=new Ratelimit({
     redis:Redis.fromEnv(),
-    limiter: Ratelimit.slidingWindow(100,"60 s")
+    limiter: Ratelimit.slidingWindow(100,"60 s"),
+    ephemeralCache: new Map(),
 });
 export default ratelimit;
