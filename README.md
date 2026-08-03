@@ -3,7 +3,7 @@
 > A fast, modern full-stack note-taking application with Upstash Redis API rate limiting and a responsive Tailwind/DaisyUI interface.
 
 ## 🔗 Live Demo
-> **Live Site:** [https://your-thinkboard-app.onrender.com](#) *(Placeholder - add deployed link here)*
+> **Live Site:** [https://thinkboard-eight-nu.vercel.app/]
 
 ---
 
