@@ -4,7 +4,7 @@ import HomePage from './pages/HomePage.jsx';
 import CreatePage from './pages/CreatePage.jsx';
 import NoteDetailPage from './pages/NoteDetailPage.jsx';
 import  toast  from 'react-hot-toast';
-
+import { Analytics } from '@vercel/analytics/react';
 const App = () => {
   return (
     <div className='relative h-full w-full'>
@@ -15,6 +15,7 @@ const App = () => {
         <Route path="/create" element={<CreatePage />} />
         <Route path="/note/:id" element={<NoteDetailPage />} />
       </Routes>
+      <Analytics />
     </div>
   )
 }

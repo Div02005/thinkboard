@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/Div02005/thinkboard#readme",
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "nodemon": "^3.1.14"
   }
 }
